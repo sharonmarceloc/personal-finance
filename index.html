@@ -1222,7 +1222,7 @@ function openReg(id){
   $('toast').classList.remove('show');
   $('rBody').scrollTop=0;
   $('reg').classList.add('show');
-  $('rMonto').focus({preventScroll:true});
+  if(!it)$('rMonto').focus({preventScroll:true});
 }
 function closeReg(){$('reg').classList.remove('show');document.activeElement&&document.activeElement.blur();}
 function drawReg(){
